@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio of TotallyNotJonh, Roblox developer.">
+    <title>TotallyNotJonh - Roblox Developer</title>
+    <link rel="icon" type="image/png" href="favicon.png">
+    <link rel="stylesheet" href="robloxportfoliostyle.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <!----navbar---->
+    <nav class="navbar">
+        <a class="logo" href="index.html">TotallyNotJonh</a>
+        <div class="menu">
+            <ul class="menu-list">
+                <li class="menu-item"><a href="index.html" class="active">Home</a></li>
+                <li class="menu-item"><a href="myprojects.html">My Projects</a></li>
+                <li class="menu-item"><a href="mycommissions.html">My Commissions</a></li>
+                <li class="menu-item"><a href="contacts.html">Contacts</a></li>
+                </ul>
+            <div class="settings">
+                <button id="icons-toggle" title="Theme"><i class="fa-solid fa-gear"></i></button>
+                <div class="icons-dropdown">
+                    <button data-theme="light"><i class="fa-solid fa-sun"></i> Light</button>
+                    <button data-theme="dark"><i class="fa-solid fa-moon"></i> Dark</button>
+                    <button data-theme="system"><i class="fa-solid fa-desktop"></i> System</button>
+                </div>
+            </div>
+            <button id="menu-toggle"><i class="fa-solid fa-bars"></i></button>
+        </div>
+    </nav>
+    <div class="navbar-placeholder"></div>
+
+    <!----header---->
+    <section id="header">
+        <h1>Hi, I'm TotallyNotJonh</h1>
+        <p>Roblox developer and creator of Build a Brainrot.</p>
+    </section>
+
+    <!----introduction---->
+    <section id="introduction" class="section">
+        <div class="page-width">
+            <div id="introduction-contents">
+                <img id="avatar" src="images&videos/home/avatar.png" alt="TotallyNotJonh Roblox avatar">
+                <div id="introduction-text-container">
+                    <h2>About me</h2>
+                    <p>My name is <strong>TotallyNotJonh</strong>. I have been playing Roblox for more than 10 years, so I know the platform well from the player side.</p>
+                    <p>I also have previous experience using AI and writing prompts for it. Because of that, I thought that making Roblox games, or taking Roblox related commissions, with AI as a helper would be a good thing to try.</p>
+                    <p>My first game, <strong>Build a Brainrot</strong>, is the result: I design the game and direct the work, and AI (Claude) helps me build it inside Roblox Studio.</p>
+                    <div id="introduction-buttons">
+                        <a class="button" href="myprojects.html">See my projects</a>
+                        <a class="button button-outline" href="contacts.html">Contact me</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!----what I do---->
+    <section id="whatido" class="section">
+        <div class="page-width">
+            <div class="section-title">
+                <h2>What I do</h2>
+            </div>
+            <div class="cards">
+                <div class="card">
+                    <i class="fa-solid fa-cube"></i>
+                    <h3>Roblox games</h3>
+                    <p>Complete game ideas, from systems and progression to maps, models and UI.</p>
+                </div>
+                <div class="card">
+                    <i class="fa-solid fa-robot"></i>
+                    <h3>AI assisted development</h3>
+                    <p>I use AI as a helper to build faster, while I decide how the game should look and play.</p>
+                </div>
+                <div class="card">
+                    <i class="fa-solid fa-handshake"></i>
+                    <h3>Commissions</h3>
+                    <p>Roblox related work for other people. Message me on the Contacts page.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!----footer---->
+    <footer id="footer">
+        <div class="page-width">
+            <div id="footer-contents">
+                <div>
+                    <h3>TotallyNotJonh</h3>
+                    <p>Roblox game developer and commissions<br>built with AI as a helper.</p>
+                </div>
+                <div>
+                    <h3>Pages</h3>
+                    <a href="index.html">Home</a>
+                    <a href="myprojects.html">My Projects</a>
+                    <a href="mycommissions.html">My Commissions</a>
+                    <a href="contacts.html">Contacts</a>
+                </div>
+                <div>
+                    <h3>Contact</h3>
+                    <a href="https://www.roblox.com/users/291295975/profile" target="_blank"><i class="fa-solid fa-gamepad"></i> Roblox profile</a>
+                    <a href="contacts.html"><i class="fa-solid fa-envelope"></i> Email</a>
+                    <a href="contacts.html"><i class="fa-brands fa-discord"></i> Discord</a>
+                </div>
+            </div>
+            <div id="footer-disclaimer">
+                <p>Not affiliated with or endorsed by Roblox Corporation. Roblox is a trademark of Roblox Corporation.<br>
+                Game development in this portfolio is done with AI assistance (Claude by Anthropic).</p>
+                <p>&copy; <span id="year">2026</span> TotallyNotJonh. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!----back to top button---->
+    <button class="back-to-top" title="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+
+    <!----image zoom---->
+    <div id="image-modal"><img id="image-modal-img" src="" alt="Zoomed image"></div>
+
+    <script src="robloxportfolioscript.js"></script>
+</body>
+</html>

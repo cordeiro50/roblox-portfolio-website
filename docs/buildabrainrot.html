@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Build a Brainrot showcase.">
+    <title>Build a Brainrot - TotallyNotJonh</title>
+    <link rel="icon" type="image/png" href="favicon.png">
+    <link rel="stylesheet" href="robloxportfoliostyle.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <!----navbar---->
+    <nav class="navbar">
+        <a class="logo" href="index.html">TotallyNotJonh</a>
+        <div class="menu">
+            <ul class="menu-list">
+                <li class="menu-item"><a href="index.html">Home</a></li>
+                <li class="menu-item"><a href="myprojects.html" class="active">My Projects</a></li>
+                <li class="menu-item"><a href="mycommissions.html">My Commissions</a></li>
+                <li class="menu-item"><a href="contacts.html">Contacts</a></li>
+                </ul>
+            <div class="settings">
+                <button id="icons-toggle" title="Theme"><i class="fa-solid fa-gear"></i></button>
+                <div class="icons-dropdown">
+                    <button data-theme="light"><i class="fa-solid fa-sun"></i> Light</button>
+                    <button data-theme="dark"><i class="fa-solid fa-moon"></i> Dark</button>
+                    <button data-theme="system"><i class="fa-solid fa-desktop"></i> System</button>
+                </div>
+            </div>
+            <button id="menu-toggle"><i class="fa-solid fa-bars"></i></button>
+        </div>
+    </nav>
+    <div class="navbar-placeholder"></div>
+
+    <!----header---->
+    <section id="header">
+        <h1>Build a Brainrot</h1>
+        <p>My first Roblox game: roll for parts, build your own brainrots and defend your base.</p>
+    </section>
+    <!----category menu---->
+    <div id="category-menu">
+        <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#trailer">Trailer</a></li>
+            <li><a href="#gameplay">Gameplay</a></li>
+            <li><a href="#brainrots">Brainrots</a></li>
+            <li><a href="#weapons">Weapons</a></li>
+            <li><a href="#bases">Bases</a></li>
+            <li><a href="#wavesmaps">Waves maps</a></li>
+            <li><a href="#map">Main map</a></li>
+            <li><a href="#madewith">Made with</a></li>
+        </ul>
+    </div>
+
+    <!----about---->
+    <section id="about" class="section category">
+        <div class="page-width">
+            <div class="section-title">
+                <h2>About the game</h2>
+                <p>What the game is about.</p>
+            </div>
+            <div class="cards">
+                <div class="card">
+                    <i class="fa-solid fa-dice"></i>
+                    <h3>Roll and build</h3>
+                    <p>Spin for brainrot parts (head, torso, arms and legs), upgrade them at the Blacksmith and mix them to create your own brainrots.</p>
+                </div>
+                <div class="card">
+                    <i class="fa-solid fa-shield-halved"></i>
+                    <h3>Defend your base</h3>
+                    <p>Waves of enemies attack your base. Your brainrots, weapon and aura fight back, and each world has its own base and waves map.</p>
+                </div>
+                <div class="card">
+                    <i class="fa-solid fa-dragon"></i>
+                    <h3>Bosses and the tower</h3>
+                    <p>Join Center Arena boss events for drops, then climb the Infinite Tower as far as you can.</p>
+                </div>
+            </div>
+            <div class="facts">
+                <div class="fact"><strong>11</strong>worlds</div>
+                <div class="fact"><strong>11</strong>unlockable bases</div>
+                <div class="fact"><strong>11</strong>weapons and 11 auras</div>
+                <div class="fact"><strong>86</strong>brainrot part sets</div>
+            </div>
+            <p style="text-align:center; margin-top:2.4rem;">
+                <a class="button" href="https://www.roblox.com/games/136104511760079/Build-a-Brainrot" target="_blank">Play Build a Brainrot on Roblox</a>
+            </p>
+        </div>
+    </section>
+
+    <!----trailer---->
+    <section id="trailer" class="section category">
+        <div class="page-width">
+            <div class="section-title">
+                <h2>Trailer</h2>
+                <p>The game trailer.</p>
+            </div>
+            <video id="trailer-video" src="images&videos/buildabrainrot/trailer/build-a-brainrot-trailer.mp4" poster="images&videos/buildabrainrot/trailer/trailer-poster.jpg" controls preload="metadata" playsinline></video>
+        </div>
+    </section>
+
+    <!----gameplay---->
+    <section id="gameplay" class="section category">
+        <div class="page-width">
+            <div class="section-title">
+                <h2>Gameplay</h2>
+                <p>Short clips and screenshots of the main parts of the game.</p>
+            </div>
+            <div class="gallery video-gallery">
+                <figure>
+                    <video src="images&videos/buildabrainrot/gameplay-clips/roll-and-upgrade-parts.mp4" controls preload="metadata" muted loop playsinline></video>
+                    <figcaption><strong>Roll and upgrade parts</strong> - spin for parts and upgrade them</figcaption>
+                </figure>
+                <figure>
+                    <video src="images&videos/buildabrainrot/gameplay-clips/weapons-and-auras.mp4" controls preload="metadata" muted loop playsinline></video>
+                    <figcaption><strong>Weapons and auras</strong> - collect weapons and auras</figcaption>
+                </figure>
+                <figure>
+                    <video src="images&videos/buildabrainrot/gameplay-clips/defend-your-base-waves.mp4" controls preload="metadata" muted loop playsinline></video>
+                    <figcaption><strong>Defend your base</strong> - a wave in progress</figcaption>
+                </figure>
+                <figure>
+                    <video src="images&videos/buildabrainrot/gameplay-clips/climb-the-tower.mp4" controls preload="metadata" muted loop playsinline></video>
+                    <figcaption><strong>Climb the tower</strong> - the Infinite Tower</figcaption>
+                </figure>
+                <figure>
+                    <video src="images&videos/buildabrainrot/gameplay-clips/worlds-and-bases.mp4" controls preload="metadata" muted loop playsinline></video>
+                    <figcaption><strong>The lobby</strong> - leaderboards and the central area</figcaption>
+                </figure>
+            </div>
+        </div>
+    </section>
+
+    <!----brainrots---->
+    <section id="brainrots" class="section category">
+        <div class="page-width">
+            <div class="section-title">
+                <h2>Brainrot models</h2>
+                <p>A few of the brainrots (base models only), assembled from parts. Click an image to zoom.</p>
+            </div>
+            <div class="gallery">
+                <figure>
+                    <img src="images&videos/buildabrainrot/brainrots/orologiolupino.jpg" alt="Orologio Lupino" loading="lazy">
+                    <figcaption><strong>Orologio Lupino</strong></figcaption>
+                </figure>
+                <figure>
+                    <img src="images&videos/buildabrainrot/brainrots/shroomobearino.jpg" alt="Shroomo Bearino" loading="lazy">
+                    <figcaption><strong>Shroomo Bearino</strong></figcaption>
+                </figure>
+                <figure>
+                    <img src="images&videos/buildabrainrot/brainrots/teapottodragonelli.jpg" alt="Teapotto Dragonelli" loading="lazy">
+                    <figcaption><strong>Teapotto Dragonelli</strong></figcaption>
+                </figure>
+                <figure>
+                    <img src="images&videos/buildabrainrot/brainrots/sciatoreyetini.jpg" alt="Sciatore Yetini" loading="lazy">
+                    <figcaption><strong>Sciatore Yetini</strong></figcaption>
+                </figure>
+                <figure>
+                    <img src="images&videos/buildabrainrot/brainrots/lavattodelfinini.jpg" alt="Lavatto Delfinini" loading="lazy">
+                    <figcaption><strong>Lavatto Delfinini</strong></figcaption>
+                </figure>
+                <figure>
+                    <img src="images&videos/buildabrainrot/brainrots/vulcanotricerotti.jpg" alt="Vulcano Tricerotti" loading="lazy">
+                    <figcaption><strong>Vulcano Tricerotti</strong></figcaption>
+                </figure>
+            </div>
+        </div>
+    </section>
+
+    <!----weapons---->
+    <section id="weapons" class="section category">
+        <div class="page-width">
+            <div class="section-title">
+                <h2>Weapons</h2>
+                <p>Each world has its own weapon.</p>
+            </div>
+            <div class="gallery">
+                <figure>
+                    <img src="images&videos/buildabrainrot/weapons/snow-weapon-hq.jpg" alt="Snow weapon" loading="lazy">
+                    <figcaption><strong>Snow weapon</strong></figcaption>
+                </figure>
+                <figure>
+                    <img src="images&videos/buildabrainrot/weapons/candy-weapon-hq.jpg" alt="Candy weapon" loading="lazy">
+                    <figcaption><strong>Candy weapon</strong></figcaption>
+                </figure>
+                <figure>
+                    <img src="images&videos/buildabrainrot/weapons/volcano-weapon-hq.jpg" alt="Volcano weapon" loading="lazy">
+                    <figcaption><strong>Volcano weapon</strong></figcaption>
+                </figure>
+                <figure>
+                    <img src="images&videos/buildabrainrot/weapons/heaven-weapon-hq.jpg" alt="Heaven weapon" loading="lazy">
+                    <figcaption><strong>Heaven weapon</strong></figcaption>
+                </figure>
+                <figure>
+                    <img src="images&videos/buildabrainrot/weapons/void-weapon-hq.jpg" alt="Void weapon" loading="lazy">
+                    <figcaption><strong>Void weapon</strong></figcaption>
+                </figure>
+            </div>
+        </div>
+    </section>
+
+    <!----bases---->
+    <section id="bases" class="section category">
+        <div class="page-width">
+            <div class="section-title">
+                <h2>Base models</h2>
+                <p>Every unlockable base has its own theme.</p>
+            </div>
+            <div class="gallery">
+                <figure>
+                    <img src="images&videos/buildabrainrot/bases/mossy-treehold.jpg" alt="Mossy Treehold" loading="lazy">
+                    <figcaption><strong>Mossy Treehold</strong> - Woods</figcaption>
+                </figure>
+                <figure>
+                    <img src="images&videos/buildabrainrot/bases/dune-bastion.jpg" alt="Dune Bastion" loading="lazy">
+                    <figcaption><strong>Dune Bastion</strong> - Desert</figcaption>
+                </figure>
+                <figure>
+                    <img src="images&videos/buildabrainrot/bases/frostfang-igloo.jpg" alt="Frostfang Igloo" loading="lazy">
+                    <figcaption><strong>Frostfang Igloo</strong> - Snow</figcaption>
+                </figure>
+                <figure>
+                    <img src="images&videos/buildabrainrot/bases/sugar-spire.jpg" alt="Sugar Spire" loading="lazy">
+                    <figcaption><strong>Sugar Spire</strong> - Candy</figcaption>
+                </figure>
+                <figure>
+                    <img src="images&videos/buildabrainrot/bases/magma-forge.jpg" alt="Magma Forge" loading="lazy">
+                    <figcaption><strong>Magma Forge</strong> - Volcano</figcaption>
+                </figure>
+                <figure>
+                    <img src="images&videos/buildabrainrot/bases/cloud-palace.jpg" alt="Cloud Palace" loading="lazy">
+                    <figcaption><strong>Cloud Palace</strong> - Heaven</figcaption>
+                </figure>
+                <figure>
+                    <img src="images&videos/buildabrainrot/bases/starfall-station.jpg" alt="Starfall Station" loading="lazy">
+                    <figcaption><strong>Starfall Station</strong> - Space</figcaption>
+                </figure>
+                <figure>
+                    <img src="images&videos/buildabrainrot/bases/voidspire.jpg" alt="Voidspire" loading="lazy">
+                    <figcaption><strong>Voidspire</strong> - Void</figcaption>
+                </figure>
+            </div>
+        </div>
+    </section>
+
+    <!----wavesmaps---->
+    <section id="wavesmaps" class="section category">
+        <div class="page-width">
+            <div class="section-title">
+                <h2>Waves maps</h2>
+                <p>The areas where the waves of enemies attack.</p>
+            </div>
+            <div class="gallery">
+                <figure>
+                    <img src="images&videos/buildabrainrot/waves-maps/woods.jpg" alt="Woods" loading="lazy">
+                    <figcaption><strong>Woods</strong></figcaption>
+                </figure>
+                <figure>
+                    <img src="images&videos/buildabrainrot/waves-maps/desert.jpg" alt="Desert" loading="lazy">
+                    <figcaption><strong>Desert</strong></figcaption>
+                </figure>
+                <figure>
+                    <img src="images&videos/buildabrainrot/waves-maps/snow.jpg" alt="Snow" loading="lazy">
+                    <figcaption><strong>Snow</strong></figcaption>
+                </figure>
+                <figure>
+                    <img src="images&videos/buildabrainrot/waves-maps/candy.jpg" alt="Candy" loading="lazy">
+                    <figcaption><strong>Candy</strong></figcaption>
+                </figure>
+                <figure>
+                    <img src="images&videos/buildabrainrot/waves-maps/volcano.jpg" alt="Volcano" loading="lazy">
+                    <figcaption><strong>Volcano</strong></figcaption>
+                </figure>
+                <figure>
+                    <img src="images&videos/buildabrainrot/waves-maps/hell.jpg" alt="Hell" loading="lazy">
+                    <figcaption><strong>Hell</strong></figcaption>
+                </figure>
+                <figure>
+                    <img src="images&videos/buildabrainrot/waves-maps/space.jpg" alt="Space" loading="lazy">
+                    <figcaption><strong>Space</strong></figcaption>
+                </figure>
+                <figure>
+                    <img src="images&videos/buildabrainrot/waves-maps/void.jpg" alt="Void" loading="lazy">
+                    <figcaption><strong>Void</strong></figcaption>
+                </figure>
+            </div>
+        </div>
+    </section>
+
+    <!----map---->
+    <section id="map" class="section category">
+        <div class="page-width">
+            <div class="section-title">
+                <h2>Main map</h2>
+                <p>The world around the bases.</p>
+            </div>
+            <div class="gallery">
+                <figure>
+                    <img src="images&videos/buildabrainrot/map/map-overview.jpg" alt="Map overview" loading="lazy">
+                    <figcaption><strong>Map overview</strong></figcaption>
+                </figure>
+                <figure>
+                    <img src="images&videos/buildabrainrot/map/center-arena.jpg" alt="Center Arena" loading="lazy">
+                    <figcaption><strong>Center Arena</strong> - boss events</figcaption>
+                </figure>
+                <figure>
+                    <img src="images&videos/buildabrainrot/map/infinite-tower.jpg" alt="Infinite Tower" loading="lazy">
+                    <figcaption><strong>Infinite Tower</strong></figcaption>
+                </figure>
+                <figure>
+                    <img src="images&videos/buildabrainrot/map/tower-interior.jpg" alt="Tower interior" loading="lazy">
+                    <figcaption><strong>Tower interior</strong> - a cleared floor</figcaption>
+                </figure>
+                <figure>
+                    <img src="images&videos/buildabrainrot/map/leaderboards.jpg" alt="Leaderboards" loading="lazy">
+                    <figcaption><strong>Leaderboards</strong> - power, coins and tower floor</figcaption>
+                </figure>
+            </div>
+        </div>
+    </section>
+
+    <!----madewith---->
+    <section id="madewith" class="section category">
+        <div class="page-width">
+            <div class="section-title">
+                <h2>How it was made</h2>
+                <p>The tools behind the game.</p>
+            </div>
+            <div class="cards">
+                <div class="card">
+                    <i class="fa-solid fa-cube"></i>
+                    <h3>Roblox Studio and Luau</h3>
+                    <p>The game is built in Roblox Studio and scripted in Luau.</p>
+                </div>
+                <div class="card">
+                    <i class="fa-solid fa-shapes"></i>
+                    <h3>Blender and Figma</h3>
+                    <p>Blender was used for 3D models and Figma for UI and icon design.</p>
+                </div>
+                <div class="card">
+                    <i class="fa-solid fa-robot"></i>
+                    <h3>AI as a helper</h3>
+                    <p>I use Claude (by Anthropic) to help build models, scripts and tools. I decide the design and test the game.</p>
+                </div>
+                <div class="card">
+                    <i class="fa-solid fa-film"></i>
+                    <h3>Trailer and images</h3>
+                    <p>The trailer and screenshots on this page were recorded from the game itself.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!----footer---->
+    <footer id="footer">
+        <div class="page-width">
+            <div id="footer-contents">
+                <div>
+                    <h3>TotallyNotJonh</h3>
+                    <p>Roblox game developer and commissions<br>built with AI as a helper.</p>
+                </div>
+                <div>
+                    <h3>Pages</h3>
+                    <a href="index.html">Home</a>
+                    <a href="myprojects.html">My Projects</a>
+                    <a href="mycommissions.html">My Commissions</a>
+                    <a href="contacts.html">Contacts</a>
+                </div>
+                <div>
+                    <h3>Contact</h3>
+                    <a href="https://www.roblox.com/users/291295975/profile" target="_blank"><i class="fa-solid fa-gamepad"></i> Roblox profile</a>
+                    <a href="contacts.html"><i class="fa-solid fa-envelope"></i> Email</a>
+                    <a href="contacts.html"><i class="fa-brands fa-discord"></i> Discord</a>
+                </div>
+            </div>
+            <div id="footer-disclaimer">
+                <p>Not affiliated with or endorsed by Roblox Corporation. Roblox is a trademark of Roblox Corporation.<br>
+                Game development in this portfolio is done with AI assistance (Claude by Anthropic).</p>
+                <p>&copy; <span id="year">2026</span> TotallyNotJonh. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!----back to top button---->
+    <button class="back-to-top" title="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+
+    <!----image zoom---->
+    <div id="image-modal"><img id="image-modal-img" src="" alt="Zoomed image"></div>
+
+    <script src="robloxportfolioscript.js"></script>
+</body>
+</html>

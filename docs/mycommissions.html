@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Roblox commissions.">
+    <title>My Commissions - TotallyNotJonh</title>
+    <link rel="icon" type="image/png" href="favicon.png">
+    <link rel="stylesheet" href="robloxportfoliostyle.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <!----navbar---->
+    <nav class="navbar">
+        <a class="logo" href="index.html">TotallyNotJonh</a>
+        <div class="menu">
+            <ul class="menu-list">
+                <li class="menu-item"><a href="index.html">Home</a></li>
+                <li class="menu-item"><a href="myprojects.html">My Projects</a></li>
+                <li class="menu-item"><a href="mycommissions.html" class="active">My Commissions</a></li>
+                <li class="menu-item"><a href="contacts.html">Contacts</a></li>
+                </ul>
+            <div class="settings">
+                <button id="icons-toggle" title="Theme"><i class="fa-solid fa-gear"></i></button>
+                <div class="icons-dropdown">
+                    <button data-theme="light"><i class="fa-solid fa-sun"></i> Light</button>
+                    <button data-theme="dark"><i class="fa-solid fa-moon"></i> Dark</button>
+                    <button data-theme="system"><i class="fa-solid fa-desktop"></i> System</button>
+                </div>
+            </div>
+            <button id="menu-toggle"><i class="fa-solid fa-bars"></i></button>
+        </div>
+    </nav>
+    <div class="navbar-placeholder"></div>
+
+    <!----header---->
+    <section id="header">
+        <h1>My Commissions</h1>
+        <p>Roblox work for other people.</p>
+    </section>
+
+    <!----commissions---->
+    <section id="commissions" class="section">
+        <div class="page-width">
+            <div class="section-title">
+                <h2>What I can help with</h2>
+                <p>I am just starting with commissions, so there are no finished ones to show yet. They will be added here when they are done.</p>
+            </div>
+            <div class="cards">
+                <div class="card">
+                    <i class="fa-solid fa-cubes"></i>
+                    <h3>Models and maps</h3>
+                    <p>Brick style models, bases and map areas for your game.</p>
+                </div>
+                <div class="card">
+                    <i class="fa-solid fa-code"></i>
+                    <h3>Game systems</h3>
+                    <p>Scripts and systems made with Luau in Roblox Studio.</p>
+                </div>
+                <div class="card">
+                    <i class="fa-solid fa-display"></i>
+                    <h3>UI</h3>
+                    <p>Menus and HUD for PC and mobile.</p>
+                </div>
+            </div>
+
+            <div class="section-title" style="margin-top: 5rem;">
+                <h2>Finished commissions</h2>
+            </div>
+            <div class="card">
+                <h3>Coming soon</h3>
+                <p>No finished commissions yet. <!-- Copy a "card" block here for each finished commission. -->
+                To ask for one, go to the <a href="contacts.html">Contacts</a> page. Prices and details are agreed in a message.</p>
+            </div>
+        </div>
+    </section>
+
+    <!----footer---->
+    <footer id="footer">
+        <div class="page-width">
+            <div id="footer-contents">
+                <div>
+                    <h3>TotallyNotJonh</h3>
+                    <p>Roblox game developer and commissions<br>built with AI as a helper.</p>
+                </div>
+                <div>
+                    <h3>Pages</h3>
+                    <a href="index.html">Home</a>
+                    <a href="myprojects.html">My Projects</a>
+                    <a href="mycommissions.html">My Commissions</a>
+                    <a href="contacts.html">Contacts</a>
+                </div>
+                <div>
+                    <h3>Contact</h3>
+                    <a href="https://www.roblox.com/users/291295975/profile" target="_blank"><i class="fa-solid fa-gamepad"></i> Roblox profile</a>
+                    <a href="contacts.html"><i class="fa-solid fa-envelope"></i> Email</a>
+                    <a href="contacts.html"><i class="fa-brands fa-discord"></i> Discord</a>
+                </div>
+            </div>
+            <div id="footer-disclaimer">
+                <p>Not affiliated with or endorsed by Roblox Corporation. Roblox is a trademark of Roblox Corporation.<br>
+                Game development in this portfolio is done with AI assistance (Claude by Anthropic).</p>
+                <p>&copy; <span id="year">2026</span> TotallyNotJonh. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!----back to top button---->
+    <button class="back-to-top" title="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+
+    <!----image zoom---->
+    <div id="image-modal"><img id="image-modal-img" src="" alt="Zoomed image"></div>
+
+    <script src="robloxportfolioscript.js"></script>
+</body>
+</html>
